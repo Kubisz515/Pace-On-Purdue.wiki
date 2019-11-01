@@ -1,0 +1,1 @@
+Pace’s website has a great graphic to show you what their pricing is, and what their available payment options are:
